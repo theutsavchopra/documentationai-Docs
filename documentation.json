@@ -88,6 +88,10 @@
               {
                 "title": "Zapier",
                 "path": "zapier"
+              },
+              {
+                "title": "Slack",
+                "path": "slack"
               }
             ]
           }

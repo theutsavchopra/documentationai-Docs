@@ -1,0 +1,111 @@
+---
+title: How to Connect Bragly to Slack
+description: Connect Bragly to Slack to post form reviews, Autosynced reviews and review deletions to the public channels you choose.
+---
+
+## **Connect your workspace**
+
+Bragly posts new form reviews, new Autosynced reviews and deleted reviews to the Slack channels you pick.
+
+Slack is not available on every plan. If your Team's plan doesn't include Slack, the page asks you to upgrade, and posts stop if the Team's plan no longer includes it.
+
+<Steps>
+<Step title="Connect with Slack">
+
+In your Team's **Integrations → Slack** page, click **Connect with Slack** and approve access in Slack.
+
+</Step>
+<Step title="Check the connection banner">
+
+Bragly shows **Slack is Connected** with your workspace name once after connecting. If you haven't added a channel, the banner prompts you to pick a public channel. If channels are already connected, it points you to their **Notifications** settings.
+
+</Step>
+</Steps>
+
+<Callout kind="alert">
+
+Connecting a different Slack workspace deletes the previous workspace's channel connections.
+
+</Callout>
+
+## **Add channels**
+
+In **Integrations → Slack**, pick a channel and click **Add Channel**. Bragly confirms with a message naming the channel.
+
+Only public channels are listed. Archived channels don't appear in the picker. Click **Refresh Channels** to reload the list. A channel that's already connected is removed from the picker, so edit its existing connection instead.
+
+## **Notifications**
+
+Each channel has its own switches for the following events:
+
+| Event | Default | When it posts |
+| --- | --- | --- |
+| Form Submitted | On | Someone submits a review through a form. Turning it off keeps your design. |
+| New Autosynced Review | On | Autosync brings in new reviews. Several reviews from one run are sent as one Batch Summary. |
+| Review Deleted | Off | A teammate deletes reviews. Deleting several at once sends one Batch Summary. |
+
+For **Form Submitted**, choose **All Forms** or **Selected Forms**. If you choose **Selected Forms**, select at least one form. The form filter doesn't apply to the other events.
+
+## **Design your messages**
+
+Open a channel's **Notifications** to choose what each event includes. Changes apply to that channel, and each event has its own design.
+
+\- **Form Submitted:** toggle Rating Stars, Source, Company / Job Title, Video Link, Form Name and Reviewer Email.
+
+\- **New Autosynced Review:** toggle Rating Stars, Source, Company / Job Title, Video Link and Reviewer Email.
+
+\- **Review Deleted:** toggle Rating Stars, Source, Company / Job Title, Video Link, Reviewer Email and Deleted By.
+
+<Callout kind="alert">
+
+If you turn on **Reviewer Email**, everyone in the Slack channel will see reviewers' email addresses.
+
+</Callout>
+
+Set **Mention** to **None**, **@here** or **@channel**. The mention appears under the message header.
+
+**Button Link** depends on the event. Form submissions link to the review in Bragly. For Autosync, choose **Review on Its Review Source** or **Review in Bragly**. If a review doesn't have a valid source URL, the source button is left out. Deleted-review messages have no button.
+
+Click **Save** to keep your changes.
+
+## **Preview and test**
+
+The **Preview** updates as you change the design. It uses sample reviews. For **New Autosynced Review** and **Review Deleted**, use the **Single / Batch** switch to preview either format.
+
+Click **Send Test Notification** to post the current design, including unsaved changes, to the real Slack channel. A successful test shows **Test notification sent to Slack**. If Slack rejects it, Bragly shows **Slack rejected the test notification** with the Slack error.
+
+## **Change or remove a channel**
+
+If Slack rejects posts to a channel, its connection becomes **Disconnected** and Bragly stops posting there. When the workspace is active, click **Pick Another Channel** to post to a different channel while keeping the notification settings.
+
+To remove one connection, click **Remove** on the channel and confirm. Bragly stops posting to that channel. This can't be undone.
+
+## **Disconnect Slack**
+
+Click **Disconnect Slack** on the workspace card and confirm. Bragly stops posting to the workspace and deletes all of its channel connections. This can't be undone.
+
+## **Batch summaries**
+
+Several reviews from one Autosync run arrive as one **Batch Summary**. Deleting several reviews at once also sends one Batch Summary to each channel with **Review Deleted** enabled. A single deleted review sends a single message.
+
+## **Disconnected channels and workspaces**
+
+If a connected channel is archived, deleted, made private or Bragly is removed from it, Slack may reject posts and the channel becomes **Disconnected**. Bragly shows the last error and stops posting to that channel. Pick another channel to keep its notification settings.
+
+If the Bragly app is removed from Slack or its access is revoked, the workspace becomes **Disconnected** and posts stop for every channel. Your channels and settings are kept. Click **Reconnect Slack** to resume.
+
+## **Troubleshooting**
+
+\- **"That Slack sign-in link expired":** start the connection again.
+
+\- **"You don't have access to connect Slack for this Team":** check that you belong to the Team.
+
+\- **"Slack is not available on your current plan":** upgrade the Team's plan from **Billing**.
+
+\- **"Couldn't load channels from Slack":** click **Refresh Channels**. If the workspace is disconnected, reconnect Slack.
+
+\- **"That channel is already connected":** edit its existing connection instead of adding it again.
+
+\- **"Select at least one form":** select a form or choose **All Forms**.
+
+\- **"Slack could not complete the request right now":** try again in a minute. Rate limits and network errors don't disconnect the workspace or channel.
